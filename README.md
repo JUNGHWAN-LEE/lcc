@@ -1,1 +1,1 @@
-/Users/jason/Library/Mobile Documents/iCloud~md~obsidian/Documents/Valut/projects/lcc/README.md
+/Users/jason/Obsidian/Valut-local/projects/lcc/README.md

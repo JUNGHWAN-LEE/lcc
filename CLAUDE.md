@@ -1,1 +1,1 @@
-/Users/jason/Obsidian/Valut/projects/lcc/CLAUDE.md
+/Users/jason/Obsidian/Valut-local/projects/lcc/CLAUDE.md

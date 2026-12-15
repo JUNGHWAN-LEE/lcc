@@ -1,1 +1,1 @@
-/Users/jason/Library/Mobile Documents/iCloud~md~obsidian/Documents/Valut/projects/lcc/db/TABLE_DEFINITIONS.md
+/Users/jason/Obsidian/Valut-local/projects/lcc/db/TABLE_DEFINITIONS.md
