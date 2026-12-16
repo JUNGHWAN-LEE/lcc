@@ -1,1 +1,1 @@
-/Users/jason/Obsidian/Valut-local/projects/lcc/db/TABLE_DEFINITIONS.md
+/Users/jason/Obsidian/vault/projects/lcc/db/TABLE_DEFINITIONS.md

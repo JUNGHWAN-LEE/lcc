@@ -1,1 +1,1 @@
-/Users/jason/Obsidian/Valut-local/projects/lcc/README.md
+/Users/jason/Obsidian/vault/projects/lcc/README.md

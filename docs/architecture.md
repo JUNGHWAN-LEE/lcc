@@ -1,1 +1,1 @@
-/Users/jason/Obsidian/Valut-local/projects/lcc/docs/architecture.md
+/Users/jason/Obsidian/vault/projects/lcc/docs/architecture.md
